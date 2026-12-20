@@ -10,10 +10,12 @@ logger:
 
 # Enable Home Assistant API
 api:
+  encryption:
+    key: !secret cv_balkon__encryption_key
 
 ota:
   platform: esphome
-  password: "1e540e31e624c0b18ae0ea963953def6"
+  encryption:
 
 wifi:
   ssid: !secret wifi_ssid
